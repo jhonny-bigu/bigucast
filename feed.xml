@@ -14,6 +14,13 @@
       <itunes:name>Jhonny Monteiro (Bigu)</itunes:name>
       <itunes:email>jhonny.monteiro@gmail.com</itunes:email>
     </itunes:owner>
-
+    <item>
+      <title>Família em Foco – Conversa Leve e Autêntica</title>
+      <description>Bem-vindos ao BiguCast, o podcast leve e bem-humorado da família</description>
+      <enclosure url="https://jhonny-bigu.github.io/bigucast/episodes/ep_20261219_183502.mp3" length="1161134" type="audio/mpeg"/>
+      <guid isPermaLink="false">bigucast-20261219_183502</guid>
+      <pubDate>Sat, 19 Dec 2026 18:35:02 -0300</pubDate>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
