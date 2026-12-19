@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>BiguCast</title>
+    <link>https://jhonny-bigu.github.io/bigucast</link>
+    <atom:link href="https://jhonny-bigu.github.io/bigucast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>pt-br</language>
+    <description>Bate-papos leves, divertidos e curiosos com Bigu e Clara sobre o dia a dia, família, rotina e boas risadas.</description>
+    <itunes:author>Bigu</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Comedy"/>
+    <itunes:image href="https://jhonny-bigu.github.io/bigucast/cover.jpg"/>
+    <itunes:owner>
+      <itunes:name>Jhonny Monteiro (Bigu)</itunes:name>
+      <itunes:email>jhonny.monteiro@gmail.com</itunes:email>
+    </itunes:owner>
+
+  </channel>
+</rss>
